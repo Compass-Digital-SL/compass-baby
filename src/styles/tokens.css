@@ -1,0 +1,85 @@
+:root {
+  /* ---- Brand palette (Little Nest) ---- */
+  --cream: #faf5ed;
+  --butter: #f2d98b;
+  --peach: #e9b6a5;
+  --sage: #a9b9a0;
+  --blue: #b9d1dc;
+  --cocoa: #59483d;
+  --soft-white: #fffdf9;
+
+  /* ---- Derived, accessibility-driven (text on light backgrounds) ---- */
+  --ink: #3d3029; /* strongest body/headline text, ~10:1 on cream */
+  --ink-soft: #6a584b; /* muted body text, ~5.2:1 on cream (AA) */
+  --cocoa-deep: #46382f;
+  --accent: #c97a5e; /* warm terracotta, decorative */
+  --accent-ink: #a5543a; /* terracotta text/links on light, ~4.7:1 (AA) */
+  --sage-ink: #4f6149; /* sage-family text on light, AA */
+
+  /* Tints used as section / card surfaces */
+  --cream-deep: #f1e8d8;
+  --peach-tint: #f7e3dc;
+  --butter-tint: #fbf0cf;
+  --sage-tint: #e4eadf;
+  --blue-tint: #e2edf1;
+
+  /* On warm-dark (cocoa) surfaces */
+  --on-cocoa: #fdf7ec;
+  --on-cocoa-muted: #d8c7b6; /* AA on cocoa */
+  --line-on-cocoa: rgba(253, 247, 236, 0.18);
+
+  /* Lines & shadow */
+  --line: rgba(89, 72, 61, 0.14);
+  --line-strong: rgba(89, 72, 61, 0.26);
+  --error: #b3402b;
+  --shadow-card: 0 1px 2px rgba(89, 72, 61, 0.05), 0 16px 34px -18px rgba(89, 72, 61, 0.3);
+  --shadow-lift: 0 2px 6px rgba(89, 72, 61, 0.08), 0 28px 54px -20px rgba(89, 72, 61, 0.38);
+  --shadow-cta: 0 12px 26px -12px rgba(89, 72, 61, 0.55);
+
+  /* ---- Type ---- */
+  --font-display: 'Baloo 2', 'Nunito Sans', system-ui, sans-serif;
+  --font-body: 'Nunito Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fs-h1: clamp(2.9rem, 8.4vw, 6.5rem);
+  --fs-h2: clamp(2.1rem, 5vw, 4.25rem);
+  --fs-h3: clamp(1.25rem, 2.4vw, 1.7rem);
+  --fs-lead: clamp(1.0625rem, 1rem + 0.4vw, 1.3rem);
+  --fs-body: 1.0625rem;
+  --fs-small: 0.9rem;
+  --fs-eyebrow: 0.74rem;
+  --lh-body: 1.65;
+  --lh-tight: 1.02;
+
+  /* ---- Layout ---- */
+  --container: 1280px;
+  --gutter: 18px;
+  --header-h: 76px;
+  --section-y: clamp(4.5rem, 3rem + 7vw, 9rem);
+
+  /* ---- Shape (rounded, soft) ---- */
+  --radius-sm: 14px;
+  --radius-md: 22px;
+  --radius-lg: 32px;
+  --radius-xl: 44px;
+  --radius-pill: 999px;
+
+  /* ---- Focus ---- */
+  --focus-ring: 3px solid var(--accent-ink);
+  --focus-offset: 3px;
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 180ms;
+  --dur-med: 380ms;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --gutter: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --gutter: 32px;
+  }
+}

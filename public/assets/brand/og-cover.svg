@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#FAF5ED"/>
+  <circle cx="980" cy="150" r="190" fill="#F2D98B" opacity="0.5"/>
+  <circle cx="200" cy="520" r="150" fill="#A9B9A0" opacity="0.4"/>
+  <circle cx="930" cy="470" r="110" fill="#B9D1DC" opacity="0.4"/>
+  <g transform="translate(110 150)">
+    <path d="M0 70c0-24 20-42 48-42s48 18 48 42" fill="none" stroke="#59483D" stroke-width="7" stroke-linecap="round"/>
+    <path d="M8 70c10 11 24 17 40 17s30-6 40-17" fill="none" stroke="#E9B6A5" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="48" cy="52" r="13" fill="#F2D98B"/>
+    <text x="118" y="78" font-family="'Baloo 2', sans-serif" font-size="56" font-weight="800" fill="#59483D">Little Nest</text>
+  </g>
+  <text x="110" y="360" font-family="'Baloo 2', sans-serif" font-size="92" font-weight="800" fill="#59483D">A little world</text>
+  <text x="110" y="460" font-family="'Baloo 2', sans-serif" font-size="92" font-weight="800" fill="#59483D">of <tspan fill="#A5543A">wonder.</tspan></text>
+  <text x="114" y="545" font-family="'Nunito Sans', sans-serif" font-size="34" fill="#6A584B">Little Things. Big Love. — baby essentials boutique</text>
+</svg>

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#FAF5ED" />
+    <title>Little Nest — Little Things. Big Love.</title>
+    <meta
+      name="description"
+      content="Little Nest is a warm baby-essentials boutique concept: thoughtfully picked clothing, feeding, bath, nursery and newborn essentials for every little moment. A Compass Digital portfolio preview."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://little-nest.example/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Little Nest — A little world of wonder" />
+    <meta
+      property="og:description"
+      content="Thoughtfully picked essentials for every little moment, from the very first days to all the adventures ahead."
+    />
+    <meta property="og:image" content="./assets/brand/og-cover.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,700;1,6..12,400&display=swap"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Little Nest",
+        "description": "Fictional baby-essentials boutique concept and Compass Digital portfolio preview.",
+        "inLanguage": "en"
+      }
+    </script>
+  </head>
+  <body>
+    <div class="preloader" id="preloader" aria-hidden="true">
+      <span class="preloader__mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="48" height="48" focusable="false">
+          <path d="M8 30c0-8 7-14 16-14s16 6 16 14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M10 30c3.4 3.6 8.3 5.8 14 5.8S34.6 33.6 38 30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity="0.5"/>
+          <circle cx="24" cy="23" r="4.6" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="preloader__word">LITTLE NEST</span>
+      <span class="preloader__line"><span></span></span>
+    </div>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header is-top" id="site-header" data-theme="light">
+      <div class="container site-header__inner">
+        <a class="logo" href="#top" aria-label="Little Nest, back to top">
+          <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+            <path d="M6 26c0-7 6-12 14-12s14 5 14 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M8 26c2.9 3.1 7.1 5 12 5s9.1-1.9 12-5" fill="none" stroke="var(--peach)" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="20" cy="20" r="3.8" class="logo__egg"/>
+          </svg>
+          <span class="logo__word">Little Nest</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <ul class="site-nav__list" role="list">
+            <li><a class="site-nav__link" href="#categories" data-nav-link>Shop</a></li>
+            <li><a class="site-nav__link" href="#products" data-nav-link>Products</a></li>
+            <li><a class="site-nav__link" href="#newborn" data-nav-link>Newborn</a></li>
+            <li><a class="site-nav__link" href="#essentials" data-nav-link>Essentials</a></li>
+            <li><a class="site-nav__link" href="#story" data-nav-link>Our Story</a></li>
+          </ul>
+        </nav>
+
+        <div class="site-header__actions">
+          <a class="icon-btn site-header__bag" href="#products" aria-label="Shopping bag, view the collection (demo)">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M6 8h12l-1 12H7L6 8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M9 9V7a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <span class="icon-btn__count" aria-hidden="true">0</span>
+          </a>
+          <a class="btn btn--primary btn--sm site-header__cta" href="#categories">Shop Collection</a>
+          <button
+            class="menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <span class="menu-toggle__label visually-hidden">Open menu</span>
+            <span class="menu-toggle__icon" aria-hidden="true"><span></span><span></span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="mobile-menu__inner container">
+        <nav aria-label="Mobile">
+          <ul class="mobile-menu__list" role="list">
+            <li><a class="mobile-menu__link" href="#categories" data-nav-link><span class="mobile-menu__num">01</span>Shop</a></li>
+            <li><a class="mobile-menu__link" href="#products" data-nav-link><span class="mobile-menu__num">02</span>Products</a></li>
+            <li><a class="mobile-menu__link" href="#newborn" data-nav-link><span class="mobile-menu__num">03</span>Newborn</a></li>
+            <li><a class="mobile-menu__link" href="#essentials" data-nav-link><span class="mobile-menu__num">04</span>Essentials</a></li>
+            <li><a class="mobile-menu__link" href="#story" data-nav-link><span class="mobile-menu__num">05</span>Our Story</a></li>
+          </ul>
+        </nav>
+        <div class="mobile-menu__footer">
+          <a class="btn btn--primary mobile-menu__cta" href="#categories">Shop Collection <span class="btn__arrow" aria-hidden="true">→</span></a>
+          <p class="mobile-menu__note">Little Nest is a fictional boutique concept by Compass Digital.</p>
+        </div>
+      </div>
+    </div>
+
+    <main id="main" tabindex="-1">
+      <span id="top"></span>
+
+      <section id="hero" class="hero" aria-labelledby="hero-title"></section>
+      <section id="categories" class="section cats-section" aria-label="Shop by category"></section>
+      <section id="products" class="section products-section" aria-label="Featured products"></section>
+      <section id="newborn" class="section newborn-section" aria-label="Newborn collection"></section>
+      <section id="essentials" class="section essentials-section" aria-label="Everyday essentials"></section>
+      <section id="story" class="section story-section" aria-label="Our story"></section>
+      <section id="cta" class="section cta-section" aria-label="Explore the collection"></section>
+    </main>
+
+    <footer class="site-footer" id="site-footer"></footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
